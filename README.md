@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🤔 *"The horizon is merely the point where our imagination stops borrowing from the infinite."*
+> 😂 *"I finally reached the age where my back goes out more often than I do."*
 
 
 </div>
