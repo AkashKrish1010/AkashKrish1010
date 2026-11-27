@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😂 *"I finally reached the age where my back goes out more often than I do."*
+> 💻 *"Friday is the final commit before the long weekend merges our lives back into the main branch of reality."*
 
 
 </div>
