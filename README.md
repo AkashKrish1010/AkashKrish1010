@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 💻 *"Friday is the final commit before the long weekend merges our lives back into the main branch of reality."*
+> 🌱 *"The roots of your progress are fed by the quiet persistence of the days you almost gave up."*
 
 
 </div>
