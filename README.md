@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🌱 *"The roots of your progress are fed by the quiet persistence of the days you almost gave up."*
+> 💻 *"Sunday is the semicolon of the week, a brief pause before the infinite loop of Monday begins anew."*
 
 
 </div>
