@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 💻 *"Sunday is the semicolon of the week, a brief pause before the infinite loop of Monday begins anew."*
+> 😏 *"Congratulations on surviving another Monday, a day specifically designed to remind you that your dreams are currently incompatible with your alarm clock."*
 
 
 </div>
