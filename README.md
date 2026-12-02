@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😏 *"Congratulations on surviving another Monday, a day specifically designed to remind you that your dreams are currently incompatible with your alarm clock."*
+> 🧱 *"The sun rises upon your duty regardless of the storm you carry within."*
 
 
 </div>
