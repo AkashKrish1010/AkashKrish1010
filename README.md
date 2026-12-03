@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The sun rises upon your duty regardless of the storm you carry within."*
+> 🙃 *"My code is just a collection of fragile secrets held together by hope, caffeine, and a deep-seated fear of the production deployment button."*
 
 
 </div>
