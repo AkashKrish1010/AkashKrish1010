@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🙃 *"My code is just a collection of fragile secrets held together by hope, caffeine, and a deep-seated fear of the production deployment button."*
+> 😏 *"Friday is just a polite suggestion that you might actually be capable of finishing something before the weekend ruins your productivity entirely."*
 
 
 </div>
