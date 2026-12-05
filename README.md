@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😏 *"Friday is just a polite suggestion that you might actually be capable of finishing something before the weekend ruins your productivity entirely."*
+> 🚀 *"The quiet hours of Saturday are the fertile soil where tomorrow’s greatest intentions take root and begin to bloom."*
 
 
 </div>
