@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🚀 *"The quiet hours of Saturday are the fertile soil where tomorrow’s greatest intentions take root and begin to bloom."*
+> 🤔 *"The silence of a Sunday morning is not an absence of sound, but the quiet space where we finally hear our own drift."*
 
 
 </div>
