@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🤔 *"The silence of a Sunday morning is not an absence of sound, but the quiet space where we finally hear our own drift."*
+> 😂 *"I told my calendar that Wednesday is just a practice round for Friday, but it clearly didn't get the memo."*
 
 
 </div>
