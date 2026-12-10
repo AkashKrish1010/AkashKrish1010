@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😂 *"I told my calendar that Wednesday is just a practice round for Friday, but it clearly didn't get the memo."*
+> 🧱 *"The sun does not negotiate its setting, nor should you negotiate with the necessity of your own steady progress."*
 
 
 </div>
