@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The sun does not negotiate its setting, nor should you negotiate with the necessity of your own steady progress."*
+> 🙃 *"I spent six hours refactoring my code just to realize the bug was a semicolon I added while sleep-deprived on Tuesday."*
 
 
 </div>
