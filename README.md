@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🙃 *"I spent six hours refactoring my code just to realize the bug was a semicolon I added while sleep-deprived on Tuesday."*
+> 😂 *"Saturday is just a loud reminder that my laundry pile has finally achieved sentience and is currently plotting a hostile takeover of the bedroom."*
 
 
 </div>
