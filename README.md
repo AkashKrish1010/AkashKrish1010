@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😂 *"Saturday is just a loud reminder that my laundry pile has finally achieved sentience and is currently plotting a hostile takeover of the bedroom."*
+> 😂 *"Sunday is just a practice round for the existential dread of Monday morning."*
 
 
 </div>
