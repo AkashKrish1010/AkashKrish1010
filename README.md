@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😂 *"Sunday is just a practice round for the existential dread of Monday morning."*
+> 🚀 *"The quiet persistence of today builds the golden bridge to the person you are destined to become tomorrow."*
 
 
 </div>
