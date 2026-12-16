@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🚀 *"The quiet persistence of today builds the golden bridge to the person you are destined to become tomorrow."*
+> 🚀 *"The strength you gather in the quiet shadows of today will become the light that guides your path tomorrow."*
 
 
 </div>
