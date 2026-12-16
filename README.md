@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🚀 *"The strength you gather in the quiet shadows of today will become the light that guides your path tomorrow."*
+> 🚀 *"The rhythm of the week finds its strength not in the finish, but in the steady grace of your persistence today."*
 
 
 </div>
