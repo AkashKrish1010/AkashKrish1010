@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🚀 *"The rhythm of the week finds its strength not in the finish, but in the steady grace of your persistence today."*
+> 🤔 *"The horizon is not a destination but a boundary where your current understanding dissolves into the vastness of the unknown."*
 
 
 </div>
