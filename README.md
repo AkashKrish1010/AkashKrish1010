@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🤔 *"The horizon is not a destination but a boundary where your current understanding dissolves into the vastness of the unknown."*
+> 😂 *"Friday is just a dress rehearsal for the weekend, but my costume is currently a bathrobe and a questionable sense of responsibility."*
 
 
 </div>
