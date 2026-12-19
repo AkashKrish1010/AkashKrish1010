@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😂 *"Friday is just a dress rehearsal for the weekend, but my costume is currently a bathrobe and a questionable sense of responsibility."*
+> 😂 *"Saturday is just a high-stakes meeting with your couch that you have spent all week preparing for."*
 
 
 </div>
