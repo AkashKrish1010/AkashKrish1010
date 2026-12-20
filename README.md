@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😂 *"Saturday is just a high-stakes meeting with your couch that you have spent all week preparing for."*
+> 🌱 *"Growth is the quiet art of shedding who you were to make room for the person you are becoming."*
 
 
 </div>
