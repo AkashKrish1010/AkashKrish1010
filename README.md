@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🌱 *"Growth is the quiet art of shedding who you were to make room for the person you are becoming."*
+> 🧱 *"The sun rises on the inevitable, yet your will remains the sole architect of how you choose to meet the morning."*
 
 
 </div>
