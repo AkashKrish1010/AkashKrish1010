@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The sun rises on the inevitable, yet your will remains the sole architect of how you choose to meet the morning."*
+> 💻 *"Hope is the unhandled exception that keeps the system running when every logical branch predicts a crash."*
 
 
 </div>
