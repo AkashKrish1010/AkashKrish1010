@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 💻 *"Hope is the unhandled exception that keeps the system running when every logical branch predicts a crash."*
+> 🧱 *"The turning of the calendar changes nothing of the nature of the soul, which remains anchored in the quiet fortitude of the present."*
 
 
 </div>
