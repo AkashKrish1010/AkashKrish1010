@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The turning of the calendar changes nothing of the nature of the soul, which remains anchored in the quiet fortitude of the present."*
+> 🧱 *"The sun rises upon the turning year indifferent to our traditions, demanding only that we anchor our purpose within the present moment."*
 
 
 </div>
