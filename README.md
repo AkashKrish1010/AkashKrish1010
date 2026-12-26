@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The sun rises upon the turning year indifferent to our traditions, demanding only that we anchor our purpose within the present moment."*
+> 💻 *"Even the most elegant code eventually becomes legacy, yet the logic we weave remains the blueprint for every tomorrow we compile."*
 
 
 </div>
