@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 💻 *"Even the most elegant code eventually becomes legacy, yet the logic we weave remains the blueprint for every tomorrow we compile."*
+> 🌱 *"The quietest Sunday of the year is merely the soil preparing for the roots of your next great ambition to take hold."*
 
 
 </div>
