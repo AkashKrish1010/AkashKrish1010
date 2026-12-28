@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🌱 *"The quietest Sunday of the year is merely the soil preparing for the roots of your next great ambition to take hold."*
+> 😏 *"Monday is just the universe’s way of reminding you that your weekend dreams were far too optimistic to be sustainable."*
 
 
 </div>
