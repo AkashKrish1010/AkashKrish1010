@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 😏 *"Monday is just the universe’s way of reminding you that your weekend dreams were far too optimistic to be sustainable."*
+> 🌱 *"The wisdom you gather today is the silent architecture supporting the person you are destined to become tomorrow."*
 
 
 </div>
