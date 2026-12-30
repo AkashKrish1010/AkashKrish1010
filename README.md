@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🌱 *"The wisdom you gather today is the silent architecture supporting the person you are destined to become tomorrow."*
+> 🧱 *"The tide does not seek permission to recede, nor should you seek validation for the necessary closing of your own chapters."*
 
 
 </div>
