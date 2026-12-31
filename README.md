@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The tide does not seek permission to recede, nor should you seek validation for the necessary closing of your own chapters."*
+> 🧱 *"The closing of the year is merely the resetting of the horizon; steady your mind and walk forward into the next dawn."*
 
 
 </div>
