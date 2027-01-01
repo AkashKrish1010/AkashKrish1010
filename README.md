@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The closing of the year is merely the resetting of the horizon; steady your mind and walk forward into the next dawn."*
+> 🧱 *"The rising sun does not ask for permission to break the horizon, nor does the river seek praise for its inevitable path toward the sea."*
 
 
 </div>
