@@ -76,7 +76,7 @@
 <!--STARTS_HERE_QUOTE_README-->
 <div align="center">
 
-> 🧱 *"The rising sun does not ask for permission to break the horizon, nor does the river seek praise for its inevitable path toward the sea."*
+> 🧱 *"The sun rises on a path already paved by consequence; walk it with the steady step of one who accepts the destination."*
 
 
 </div>
